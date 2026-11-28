@@ -257,18 +257,18 @@ details.preg .cuerpo ul{padding-left:1.1em;display:grid;gap:6px}
 .ebook-datos span{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--tinta-2);padding:6px 10px;border-radius:99px;color:var(--tinta-2)}
 @media (max-width:860px){.ebook{grid-template-columns:1fr}}
 
-/* opiniones del ebook (mensajes) */
+/* opiniones del ebook (estilo WhatsApp) */
 .opiniones{margin-top:clamp(28px,4vw,48px);display:grid;gap:20px}
 .opiniones-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
 .opiniones-cab .ceja b{color:var(--acento);font-weight:500}
-.chat{list-style:none;margin:0;padding:clamp(18px,3vw,32px);background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio);columns:3 280px;column-gap:18px}
-.msj{break-inside:avoid;margin:0 0 18px;display:grid;gap:6px;justify-items:stretch}
-.msj:nth-child(even) .meta{justify-content:flex-end}
-.burbuja{position:relative;margin:0;max-width:100%;background:var(--lienzo);border:1px solid var(--linea);border-radius:16px 16px 16px 4px;padding:13px 16px;font-size:.96rem;line-height:1.5;color:var(--tinta)}
-.msj:nth-child(even) .burbuja{background:var(--arena);border-color:transparent;border-radius:16px 16px 4px 16px}
-.meta{font-family:var(--f-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);display:flex;align-items:center;gap:6px;padding-inline:4px}
-.meta .ok{color:var(--acento);letter-spacing:-.1em}
-@media (max-width:560px){.chat{columns:1}.msj .burbuja,.msj:nth-child(even) .burbuja{border-radius:16px 16px 16px 4px}}
+.chat{--wa-fondo:#EFEAE2;--wa-burbuja:#D9FDD3;--wa-texto:#111B21;--wa-hora:#667781;--wa-check:#53BDEB;list-style:none;margin:0;padding:clamp(16px,3vw,28px);background-color:var(--wa-fondo);background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1.4px);background-size:14px 14px;border-radius:var(--radio);columns:3 280px;column-gap:22px}
+.msj{break-inside:avoid;margin:0 0 12px;padding-right:8px}
+.burbuja{position:relative;margin:0;background:var(--wa-burbuja);color:var(--wa-texto);border-radius:8px 0 8px 8px;padding:7px 10px 8px 10px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:.95rem;line-height:1.38;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.burbuja::before{content:"";position:absolute;top:0;right:-8px;border-style:solid;border-width:0 0 10px 8px;border-color:transparent transparent transparent var(--wa-burbuja)}
+.burbuja::after{content:"✓✓";float:right;margin:8px 0 -4px 10px;font-size:.72rem;letter-spacing:-.32em;padding-right:.32em;color:var(--wa-check);line-height:1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chat{--wa-fondo:#0B141A;--wa-burbuja:#005C4B;--wa-texto:#E9EDEF;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1.4px)}}
+:root[data-theme="dark"] .chat{--wa-fondo:#0B141A;--wa-burbuja:#005C4B;--wa-texto:#E9EDEF;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1.4px)}
+@media (max-width:560px){.chat{columns:1}}
 
 /* footer */
 footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clamp(64px,9vw,120px)}
