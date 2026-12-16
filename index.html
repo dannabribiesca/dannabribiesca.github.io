@@ -30,6 +30,7 @@
       "name": "Danna Bribiesca",
       "alternateName": "Danna Bribiesca Jaramillo",
       "jobTitle": "Nutrióloga clínica",
+      "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Cédula profesional", "identifier": "15834270"},
       "url": "https://nutriologadannabribiesca.com/",
       "image": "https://nutriologadannabribiesca.com/img/f1.jpg",
       "alumniOf": {"@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey"},
@@ -336,6 +337,55 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
 .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid var(--linea);font-family:var(--f-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-2)}
 @media (max-width:760px){.pie{grid-template-columns:1fr 1fr}.pie > div:first-child{grid-column:1/-1}}
 
+
+/* enfoque */
+.areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--linea)}
+.area{padding:26px 22px 8px 0;display:grid;gap:10px;align-content:start}
+.area+.area{padding-left:22px;border-left:1px solid var(--linea)}
+.area .n{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.16em;color:var(--acento)}
+.area h3,.tipo h3,.prep-col h3{font-family:var(--f-display);font-weight:400;font-size:1.5rem;line-height:1.1;margin:0;letter-spacing:-.01em}
+.area p,.tipo p{margin:0;color:var(--tinta-2);font-size:.95rem}
+@media (max-width:900px){.areas{grid-template-columns:1fr 1fr}.area:nth-child(3){padding-left:0;border-left:0}}
+@media (max-width:520px){.areas{grid-template-columns:1fr}.area,.area+.area{padding-left:0;border-left:0;border-bottom:1px solid var(--linea);padding-bottom:22px}}
+/* tipos */
+.tipos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tipo{background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio);padding:26px 22px;display:grid;gap:10px;align-content:start}
+.tipo .ceja{color:var(--acento)}
+.nota-regalo{margin:22px 0 0;font-family:var(--f-display);font-style:italic;font-size:1.25rem;color:var(--acento)}
+@media (max-width:900px){.tipos{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tipos{grid-template-columns:1fr}}
+/* en línea */
+.en-linea-cab{margin:clamp(40px,6vw,72px) 0 0}
+.en-linea-cab .titulo{color:#FAF7F2}
+.en-linea-cab .titulo em{color:var(--salvia2)}
+.pasos-5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.pasos-5 .paso h3{font-size:1.3rem}
+.pasos-5 .paso::before{width:100%;background:var(--salvia2);opacity:.5}
+@media (max-width:900px){.pasos-5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pasos-5{grid-template-columns:1fr}}
+/* preparación */
+.prep{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.prep-col{border-top:2px solid var(--acento);padding-top:20px;display:grid;gap:12px;align-content:start}
+.prep-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.prep-col li{padding-left:18px;position:relative;color:var(--tinta-2)}
+.prep-col li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--salvia)}
+.prep-col li b{color:var(--tinta);font-weight:600}
+.prep-col p{margin:0;color:var(--tinta-2)}
+.prep-form{background:var(--arena);border-top:0;border-radius:var(--radio);padding:26px;justify-items:start}
+@media (max-width:900px){.prep{grid-template-columns:1fr}}
+/* ubicación */
+.ubic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.ubic-txt{display:grid;gap:20px;align-content:start}
+.ubic address{font-style:normal;font-size:1.15rem;line-height:1.5}
+.ubic address span{color:var(--tinta-2);font-size:1rem}
+.horario{margin:0;display:grid;border-top:1px solid var(--linea)}
+.horario div{display:grid;grid-template-columns:10em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--linea)}
+.horario dt{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2);padding-top:3px}
+.horario dd{margin:0}
+.ubic-mapa{border-radius:var(--radio);overflow:hidden;min-height:380px;background:var(--arena)}
+.ubic-mapa iframe{border:0;width:100%;height:100%;min-height:380px;display:block;filter:saturate(.7)}
+@media (max-width:860px){.ubic{grid-template-columns:1fr}}
+
 /* flotantes */
 .flotantes{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;display:grid;gap:10px;justify-items:end}
 .wa{width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.18);transition:transform .25s}
@@ -365,6 +415,7 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
       <a href="#proceso">Cómo funciona</a>
       <a href="#dudas">Dudas</a>
       <a href="#objetivo">Tu objetivo</a>
+      <a href="#ubicacion">Ubicación</a>
       <a href="#ebook">Ebook</a>
       <a class="btn btn-solido" href="https://wa.me/524612519528?text=Hola%20Danna%2C%20me%20gustar%C3%ADa%20agendar%20una%20consulta.%20Te%20cuento%20mi%20situaci%C3%B3n%3A" target="_blank" rel="noopener">Agendar <span class="fl">→</span></a>
     </nav>
@@ -383,9 +434,9 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
         <img src="img/f1.jpg" alt="Danna sonriendo con su laptop en el consultorio" fetchpriority="high">
         <span class="num">01</span>
         <div class="panel-txt">
-          <p class="ceja">Consulta 1:1 · 60 min</p>
+          <p class="ceja">Primera vez · 60–75 min</p>
           <h2 class="titulo">Consulta</h2>
-          <div class="chips"><span class="chip">Evaluación completa</span><span class="chip">Composición corporal</span><span class="chip">Seguimientos</span></div>
+          <div class="chips"><span class="chip">Historia clínica</span><span class="chip">InBody</span><span class="chip">Laboratorios</span><span class="chip">Plan personalizado</span></div>
           <span class="ver">Ver qué incluye <i>→</i></span>
         </div>
       </a>
@@ -412,10 +463,10 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
     </div>
 
     <div class="cinta">
-      <div><span class="ceja">Duración</span><b>60 minutos</b></div>
-      <div><span class="ceja">Modalidad</span><b>En línea</b></div>
-      <div><span class="ceja">Presencial</span><b>Zapopan</b></div>
-      <div><span class="ceja">Agenda</span><b>Por WhatsApp</b></div>
+      <div><span class="ceja">Primera vez</span><b>60–75 min</b></div>
+      <div><span class="ceja">Seguimiento</span><b>30–40 min</b></div>
+      <div><span class="ceja">Presencial</span><b>Los Pinos, Zapopan</b></div>
+      <div><span class="ceja">En línea</span><b>Google Meet</b></div>
     </div>
   </div>
 
@@ -465,6 +516,22 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
     </div>
   </section>
 
+  <section class="envoltura" id="enfoque">
+    <div class="cab-seccion">
+      <div>
+        <p class="ceja">Mi enfoque</p>
+        <h2 class="titulo t-l">Tu progreso es <em>más que la báscula</em></h2>
+      </div>
+      <p class="lead">Trabajo con historia clínica, composición corporal con InBody y tus laboratorios para entender de dónde partes. Medimos tu avance por cómo te sientes: energía, digestión, descanso y tu relación con la comida.</p>
+    </div>
+    <div class="areas">
+      <div class="area rev"><span class="n">01</span><h3>Resistencia a la insulina y diabetes</h3><p>Entendemos tus laboratorios y armamos un plan para estabilizar tu glucosa sin dietas imposibles.</p></div>
+      <div class="area rev"><span class="n">02</span><h3>SOP</h3><p>Alimentación y hábitos que acompañan tu tratamiento y tus síntomas, no solo tu peso.</p></div>
+      <div class="area rev"><span class="n">03</span><h3>Salud digestiva</h3><p>Inflamación, colitis o síntomas que no se van. Formación en dieta baja en FODMAP con Monash University.</p></div>
+      <div class="area rev"><span class="n">04</span><h3>Peso y composición corporal</h3><p>Cambios que se miden con InBody y se sostienen en tu vida real, sin enfoque pesocentrista.</p></div>
+    </div>
+  </section>
+
   <section class="envoltura" id="sobre">
     <div class="sobre">
       <div class="sobre-fotos rev">
@@ -473,8 +540,8 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
       <div class="sobre-txt">
         <p class="ceja">Sobre mí</p>
         <h2 class="titulo t-l">LNB Danna Bribiesca</h2>
-        <p class="lead">Nutrióloga. Te puedo ayudar a tratar o prevenir enfermedades, mejorar tus niveles de energía, mejorar tu digestión, encontrar un balance saludable, organizar tu alimentación y mejorar tu composición corporal.</p>
-        <div class="credencial"><span>Nutrición y Bienestar Integral</span><span>Tec de Monterrey</span></div>
+        <p class="lead">Nutrióloga clínica. Te puedo ayudar a tratar o prevenir enfermedades, mejorar tus niveles de energía, mejorar tu digestión, encontrar un balance saludable, organizar tu alimentación y mejorar tu composición corporal.</p>
+        <div class="credencial"><span>Nutrición y Bienestar Integral</span><span>Tec de Monterrey</span><span>FODMAP · Monash University</span><span>Céd. Prof. 15834270</span></div>
         <details class="mas-sobre">
           <summary>Leer más <i>+</i></summary>
           <div class="cuerpo">
@@ -520,6 +587,23 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
     </div>
   </section>
 
+  <section class="envoltura" id="tipos">
+    <div class="cab-seccion">
+      <div>
+        <p class="ceja">Modalidades</p>
+        <h2 class="titulo t-l">Tipos de consulta</h2>
+      </div>
+      <p class="lead">Costos y paquetes te los comparto por WhatsApp. Si necesitas reagendar, avísame con 24 h de anticipación.</p>
+    </div>
+    <div class="tipos">
+      <div class="tipo rev"><span class="ceja">60–75 min</span><h3>Primera vez</h3><p>Historia clínica, InBody, revisión de laboratorios y plan personalizado.</p></div>
+      <div class="tipo rev"><span class="ceja">30–40 min</span><h3>Seguimiento presencial</h3><p>Revisamos avances, ajustamos tu plan e incluye medición con InBody.</p></div>
+      <div class="tipo rev"><span class="ceja">Videollamada</span><h3>Seguimiento en línea</h3><p>La misma atención personalizada por Google Meet, desde donde estés.</p></div>
+      <div class="tipo rev"><span class="ceja">Sin consulta</span><h3>Check-up InBody</h3><p>Medición de composición corporal con interpretación.</p></div>
+    </div>
+    <p class="nota-regalo">Recomiéndame y recibe un <b>InBody de regalo</b>.</p>
+  </section>
+
   <div class="envoltura" id="proceso">
     <div class="proceso rev">
       <div class="cab-seccion" style="margin-bottom:0">
@@ -535,8 +619,84 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
         <div class="paso"><span class="n">PASO 03</span><h3>Tu plan</h3><p>Te llevas un plan hecho para ti, con mini clase, recetarios y material para que sepas qué hacer desde el primer día.</p></div>
         <div class="paso"><span class="n">PASO 04</span><h3>Seguimiento</h3><p>Cada 2 a 3 semanas revisamos qué funcionó, qué no y ajustamos. Los cambios se construyen, no se improvisan.</p></div>
       </div>
+      <div class="cab-seccion en-linea-cab">
+        <div>
+          <p class="ceja">Consulta en línea</p>
+          <h3 class="titulo t-m">La misma atención, <em>desde donde estés</em></h3>
+        </div>
+        <p class="lead">Para tu cita: lugar tranquilo, buena conexión y tus laboratorios a la mano.</p>
+      </div>
+      <div class="pasos pasos-5">
+        <div class="paso"><span class="n">01</span><h3>Agenda tu cita</h3><p>Por WhatsApp, eligiendo día y hora.</p></div>
+        <div class="paso"><span class="n">02</span><h3>Llena tu cuestionario</h3><p>Te envío el link; toma menos de 5 minutos.</p></div>
+        <div class="paso"><span class="n">03</span><h3>Conéctate por Google Meet</h3><p>Te mando el link 10 minutos antes de tu cita.</p></div>
+        <div class="paso"><span class="n">04</span><h3>Paga al terminar</h3><p>Por transferencia; mándame tu comprobante por WhatsApp.</p></div>
+        <div class="paso"><span class="n">05</span><h3>Recibe tu plan en PDF</h3><p>Te llega por WhatsApp, listo para guardar o imprimir.</p></div>
+      </div>
     </div>
   </div>
+
+  <section class="envoltura" id="preparacion">
+    <div class="cab-seccion">
+      <div>
+        <p class="ceja">Antes de tu consulta</p>
+        <h2 class="titulo t-l">Cómo prepararte</h2>
+      </div>
+      <p class="lead">Así tu medición InBody sale precisa y aprovechamos al máximo tu cita. Llega 10 minutos antes.</p>
+    </div>
+    <div class="prep">
+      <div class="prep-col rev">
+        <h3>Para tu InBody</h3>
+        <ul>
+          <li><b>Ayuno de 3–4 h.</b> Agua sí, en sorbos pequeños.</li>
+          <li><b>Sin ejercicio intenso</b> ese día, antes de tu cita.</li>
+          <li><b>Sin alcohol ni café.</b> Alcohol 24 h antes; café, ese día.</li>
+          <li><b>Pasa al baño</b> justo antes de la medición.</li>
+          <li><b>Sin metales:</b> reloj, anillos, pulseras, aretes.</li>
+          <li><b>Manos y pies limpios,</b> sin crema. Te mides descalza/o.</li>
+        </ul>
+      </div>
+      <div class="prep-col rev">
+        <h3>Qué traer</h3>
+        <ul>
+          <li><b>Laboratorios,</b> si tienes, de menos de 3 meses.</li>
+          <li><b>Medicamentos</b> y suplementos que tomes.</li>
+          <li><b>Tu cuestionario</b> lleno antes de tu cita.</li>
+          <li><b>Ropa cómoda,</b> ligera y fácil de mover.</li>
+        </ul>
+        <h3 style="margin-top:22px">Avísame antes si…</h3>
+        <ul>
+          <li>Tienes <b>marcapasos</b> o un dispositivo electrónico implantado.</li>
+          <li>Estás <b>embarazada</b>.</li>
+          <li>Estarás en tu <b>periodo</b> ese día.</li>
+          <li>Tienes <b>prótesis o placas</b> metálicas.</li>
+        </ul>
+      </div>
+      <div class="prep-col prep-form rev">
+        <h3>Tu cuestionario</h3>
+        <p>Llénalo antes de llegar; toma menos de 5 minutos y me ayuda a preparar tu consulta.</p>
+        <a class="btn btn-solido" href="https://dannabribiesca.github.io/formulario/#primera-vez" target="_blank" rel="noopener">Primera vez <span class="fl">→</span></a>
+        <a class="btn" href="https://dannabribiesca.github.io/formulario/#seguimiento" target="_blank" rel="noopener">Seguimiento <span class="fl">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="envoltura" id="ubicacion">
+    <div class="ubic rev">
+      <div class="ubic-txt">
+        <p class="ceja"><span id="nuevo-tag">Nuevo consultorio · a partir del 1 de enero de 2027</span></p>
+        <h2 class="titulo t-l">Ubicación y horario</h2>
+        <address>Av. de los Pinos 200, Int. 34<br>Col. Los Pinos, 45120 Zapopan, Jalisco<br><span>A un lado de la Escuela Los Altos</span></address>
+        <dl class="horario">
+          <div><dt>Lunes a viernes</dt><dd>9:00 – 12:00 h<br>16:00 – 20:00 h</dd></div>
+          <div><dt>Sábado</dt><dd>10:00 – 14:00 h</dd></div>
+          <div><dt>Domingo</dt><dd>Cerrado</dd></div>
+        </dl>
+        <div><a class="btn btn-solido" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20de%20los%20Pinos%20200%2C%20Los%20Pinos%2C%2045120%20Zapopan%2C%20Jal." target="_blank" rel="noopener">Abrir en Maps <span class="fl">→</span></a></div>
+      </div>
+      <div class="ubic-mapa"><iframe title="Mapa del consultorio en Av. de los Pinos 200, Zapopan" src="https://www.google.com/maps?q=Av.%20de%20los%20Pinos%20200%2C%20Los%20Pinos%2C%2045120%20Zapopan%2C%20Jal.&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </section>
 
   <section class="envoltura" id="dudas">
     <div class="faq">
@@ -547,17 +707,19 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
         <div><a class="btn btn-solido" href="https://wa.me/524612519528?text=Hola%20Danna%2C%20tengo%20una%20duda%20antes%20de%20agendar%3A" target="_blank" rel="noopener">Tengo otra duda <span class="fl">→</span></a></div>
       </div>
       <div class="faq-lista">
-          <details class="preg"><summary><span class="n">01</span><span>¿Cuánto dura la consulta?</span><i>+</i></summary><div class="cuerpo"><p>La primera consulta dura <b>60 minutos</b>: tiempo para conocer tu historia, hacer tu evaluación y explicarte tu plan sin prisas. Los seguimientos son más cortos, de 30 a 45 minutos.</p></div></details>
-          <details class="preg"><summary><span class="n">02</span><span>¿Es en línea o presencial?</span><i>+</i></summary><div class="cuerpo"><p>Las dos. Presencial en Zapopan o en línea desde donde estés. El acompañamiento es el mismo; lo único que cambia es cómo medimos tu progreso.</p></div></details>
-          <details class="preg"><summary><span class="n">03</span><span>¿Qué tengo que llevar o preparar?</span><i>+</i></summary><div class="cuerpo"><ul><li>Tus estudios de laboratorio recientes, si los tienes.</li><li>La lista de medicamentos y suplementos que tomas.</li><li>El cuestionario previo que te mando antes de la cita.</li><li>Ropa cómoda.</li></ul><p>Antes de tu cita te mando las indicaciones para que tu medición salga lo más precisa posible.</p></div></details>
+          <details class="preg"><summary><span class="n">01</span><span>¿Cuánto dura la consulta?</span><i>+</i></summary><div class="cuerpo"><p>La primera consulta dura <b>60 a 75 minutos</b>: historia clínica, InBody, revisión de laboratorios y tu plan personalizado, sin prisas. Los seguimientos presenciales duran <b>30 a 40 minutos</b> e incluyen InBody.</p></div></details>
+          <details class="preg"><summary><span class="n">02</span><span>¿Es en línea o presencial?</span><i>+</i></summary><div class="cuerpo"><p>Las dos. Presencial en Av. de los Pinos 200, col. Los Pinos, Zapopan, o en línea por Google Meet desde donde estés. El acompañamiento es el mismo; lo único que cambia es cómo medimos tu progreso.</p></div></details>
+          <details class="preg"><summary><span class="n">03</span><span>¿Qué tengo que llevar o preparar?</span><i>+</i></summary><div class="cuerpo"><ul><li>Tus laboratorios, si tienes, de menos de 3 meses.</li><li>La lista de medicamentos y suplementos que tomas.</li><li>Tu cuestionario lleno antes de la cita.</li><li>Ropa cómoda.</li></ul><p>Para que tu InBody salga preciso: ayuno de 3–4 h, sin ejercicio intenso, sin alcohol ni café y sin metales. Todo el detalle está en <a href="#preparacion">Cómo prepararte</a>.</p></div></details>
           <details class="preg"><summary><span class="n">04</span><span>¿Necesito estudios de laboratorio?</span><i>+</i></summary><div class="cuerpo"><p>No son requisito para empezar. Si tienes estudios recientes, los revisamos y los integramos a tu plan. Si no, según tu caso te indico cuáles vale la pena hacer.</p></div></details>
           <details class="preg"><summary><span class="n">05</span><span>Tengo una condición de salud, ¿me puedes ayudar?</span><i>+</i></summary><div class="cuerpo"><p>Sí. La alimentación es parte del tratamiento y la prevención de muchas enfermedades. Cuéntame tu caso por WhatsApp y armamos tu plan tomando en cuenta tu diagnóstico y tu tratamiento.</p></div></details>
           <details class="preg"><summary><span class="n">06</span><span>¿Me vas a dar una dieta estricta?</span><i>+</i></summary><div class="cuerpo"><p>No hay un formato único. Lo elegimos según tu objetivo y cómo es tu día a día: a algunas personas les funciona algo más estructurado y otras necesitan más flexibilidad. Lo importante es que lo puedas sostener.</p></div></details>
           <details class="preg"><summary><span class="n">07</span><span>¿Cómo vamos a medir mi progreso?</span><i>+</i></summary><div class="cuerpo"><p>En cada seguimiento vamos viendo cómo te sientes. Para mí lo más importante son tus síntomas y cómo van cambiando: tu energía, tu digestión, tu descanso y tu relación con la comida.</p><p>El peso llega por añadidura. No soy una nutrióloga pesocentrista: tu progreso es mucho más que un número en la báscula.</p></div></details>
-          <details class="preg"><summary><span class="n">08</span><span>¿Cada cuánto son los seguimientos?</span><i>+</i></summary><div class="cuerpo"><p>Cada 2 a 3 semanas, de 30 a 45 minutos. Suficiente para ver avances, ajustar lo que haga falta y no perder el ritmo.</p></div></details>
+          <details class="preg"><summary><span class="n">08</span><span>¿Cada cuánto son los seguimientos?</span><i>+</i></summary><div class="cuerpo"><p>Cada 2 a 3 semanas, de 30 a 40 minutos. Pueden ser presenciales (con InBody) o en línea. Suficiente para ver avances, ajustar lo que haga falta y no perder el ritmo.</p></div></details>
           <details class="preg"><summary><span class="n">09</span><span>¿Puedo escribirte si me surge una duda?</span><i>+</i></summary><div class="cuerpo"><p>Sí. La resolución de dudas es parte de tu acompañamiento, para que no tengas que esperar hasta la siguiente cita con algo que te está frenando.</p></div></details>
           <details class="preg"><summary><span class="n">10</span><span>Ya lo he intentado muchas veces, ¿por qué ahora sería diferente?</span><i>+</i></summary><div class="cuerpo"><p>Es más común de lo que crees. Muchas veces lo que falla no es tu fuerza de voluntad, sino un plan que no estaba hecho para tu vida. Empezamos por entender qué pasó antes, para no repetirlo.</p></div></details>
-          <details class="preg"><summary><span class="n">11</span><span>¿Cómo agendo y cuánto cuesta?</span><i>+</i></summary><div class="cuerpo"><p>Escríbeme por WhatsApp. Ahí te comparto disponibilidad, costos y todo lo que necesitas para tu primera cita.</p></div></details>
+          <details class="preg"><summary><span class="n">11</span><span>¿Cómo agendo y cuánto cuesta?</span><i>+</i></summary><div class="cuerpo"><p>Escríbeme por WhatsApp. Ahí te comparto disponibilidad, costos, paquetes y todo lo que necesitas para tu primera cita.</p></div></details>
+          <details class="preg"><summary><span class="n">12</span><span>¿Cómo pago?</span><i>+</i></summary><div class="cuerpo"><p>Por transferencia. Mándame tu comprobante por WhatsApp para confirmar tu cita. En la consulta en línea pagas al terminar.</p></div></details>
+          <details class="preg"><summary><span class="n">13</span><span>¿Y si necesito reagendar?</span><i>+</i></summary><div class="cuerpo"><p>Sin problema: avísame con <b>24 horas de anticipación</b> y buscamos otro horario.</p></div></details>
       </div>
     </div>
   </section>
@@ -612,13 +774,13 @@ footer{padding-block:56px 40px;border-top:1px solid var(--linea);margin-top:clam
     <div class="pie">
       <div>
         <a class="marca" href="#inicio"><img src="img/logo-db.svg" alt="" width="38" height="44"><span class="marca-txt"><b>Danna Bribiesca</b><span>LNB · Nutrióloga clínica</span></span></a>
-        <p class="lead" style="font-size:.95rem;margin-top:16px;max-width:36ch">Nutrición clara y acompañamiento cercano. Consultas 1:1 en línea y presencial en Zapopan.</p>
+        <p class="lead" style="font-size:.95rem;margin-top:16px;max-width:36ch">Nutrición clara y acompañamiento cercano. Av. de los Pinos 200, Int. 34, col. Los Pinos, Zapopan. Lun–vie 9–12 y 16–20 h · sáb 10–14 h.</p>
       </div>
-      <div><h4>Consulta</h4><ul><li><a href="#consulta">Qué incluye</a></li><li><a href="#proceso">Cómo funciona</a></li><li><a href="#dudas">Preguntas frecuentes</a></li><li><a href="#objetivo">Tu objetivo y agenda</a></li></ul></div>
+      <div><h4>Consulta</h4><ul><li><a href="#consulta">Qué incluye</a></li><li><a href="#proceso">Cómo funciona</a></li><li><a href="#dudas">Preguntas frecuentes</a></li><li><a href="#preparacion">Cómo prepararte</a></li><li><a href="#ubicacion">Ubicación y horario</a></li><li><a href="#objetivo">Tu objetivo y agenda</a></li></ul></div>
       <div><h4>Sobre mí</h4><ul><li><a href="#sobre">Conóceme</a></li><li><a href="https://www.instagram.com/nutreaa_danna/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
       <div><h4>Contacto</h4><ul><li><a href="https://wa.me/524612519528" target="_blank" rel="noopener">WhatsApp</a></li><li>461 251 9528</li><li><a href="https://dannabribiesca2.hotmart.host/guia-practica-de-nutricion-clinica-a8fdb23b-9bfe-49a8-a010-92bb07d35404" target="_blank" rel="noopener">Ebook Nutrición Clínica</a></li></ul></div>
     </div>
-    <div class="legal"><span>© 2026 Danna Bribiesca</span><span>@nutreaa_danna</span></div>
+    <div class="legal"><span>© 2026 L.N. Danna Bribiesca · Céd. Prof. 15834270</span><span>@nutreaa_danna</span></div>
   </div>
 </footer>
 
@@ -651,7 +813,7 @@ paneles.forEach(p=>{
 // qué incluye
 const items=[
   ['Evaluación nutricional completa','Antes de decirte qué comer, necesito conocerte: tu historia clínica, tus hábitos, cómo comes hoy y qué quieres lograr. Todo lo demás parte de aquí.','f2'],
-  ['Composición corporal','El peso no cuenta toda la historia. Medimos tu composición corporal para ver cambios reales, aunque la báscula no se mueva.','f5'],
+  ['Composición corporal con InBody','El peso no cuenta toda la historia. Medimos tu composición corporal con InBody en cada consulta presencial para ver cambios reales, aunque la báscula no se mueva.','f5'],
   ['Análisis de bioquímicos','Tus estudios dicen mucho. Los reviso contigo, te explico qué significan y los integro a tu plan.','f6'],
   ['Mini clases personalizadas','Explicaciones cortas y hechas para tu caso. Cuando entiendes el porqué, es mucho más fácil sostener el cómo.','f3'],
   ['Plan de alimentación adaptado','No hay un formato único: lo elegimos según tu objetivo y tu día a día, para que sea un plan que sí puedas seguir.','c5'],
@@ -659,7 +821,7 @@ const items=[
   ['Recetarios','Ideas prácticas para que tu plan se vea (y se sienta) rico en tu cocina, no solo en papel.','c4'],
   ['Actividades prácticas','Pequeños retos para llevar lo que aprendes a tu rutina y construir hábitos que se queden.','f7'],
   ['Resolución de dudas','Si algo no te queda claro entre consultas, me escribes. No tienes que esperar a la siguiente cita.','f8'],
-  ['Objetivos claros y seguimientos','Metas concretas que revisamos cada 2 a 3 semanas para ajustar el plan y que sigas avanzando.','f4'],
+  ['Objetivos claros y seguimientos','Metas concretas que revisamos cada 2 a 3 semanas para ajustar el plan y que sigas avanzando. Tu plan te llega en PDF por WhatsApp.','f4'],
 ];
 const lista=document.getElementById('lista'),dImg=document.getElementById('det-img'),dN=document.getElementById('det-n'),dT=document.getElementById('det-t'),dD=document.getElementById('det-d');
 items.forEach(([t,d],i)=>{
@@ -712,6 +874,9 @@ copiar.addEventListener('click',()=>{
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok).catch(()=>{getSelection().selectAllChildren(document.getElementById('num-txt'))});
   else getSelection().selectAllChildren(document.getElementById('num-txt'));
 });
+
+// etiqueta de consultorio nuevo: visible hasta marzo 2027
+if(new Date()>=new Date('2027-01-01')){const t=document.getElementById('nuevo-tag');t.textContent=new Date()<new Date('2027-03-01')?'Nuevo consultorio':'Consultorio'}
 
 // volver arriba
 const arriba=document.getElementById('arriba');
